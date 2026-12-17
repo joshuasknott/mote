@@ -1,4 +1,6 @@
-# Mote — the world's most overengineered desktop pet
+# Mote
+
+*The world’s most overengineered desktop pet.*
 
 Six small, realistic animals that live on your Windows desktop. Choose a
 cat, Shiba Inu, lop rabbit, fox, barn owl, or tortoise from a game-style
@@ -6,6 +8,8 @@ character picker, put together a lineup of up to four pets, and bring them
 home. No feeding chores, accounts, chat, or notifications.
 
 ![The six pets rendered by Mote](docs/characters.png)
+
+[Pick a pet](#pick-a-pet) · [Run](#run) · [Architecture and checks](#architecture-and-checks) · [Privacy and limits](#privacy-and-limits)
 
 ## Pick a pet
 
